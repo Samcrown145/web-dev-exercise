@@ -1,0 +1,127 @@
+ @media screen and (max-width: 768px) {
+    .one {
+        display: none;
+    }
+
+    .logo {
+        width: 40%;
+        margin: 5px 15px !important;
+    }
+    .two  {
+       margin-left: 102px !important;
+       width: 50% !important;
+    }
+
+    .header {
+        flex-direction: column-reverse; 
+        align-items: center;
+        
+    }
+
+    .heading h1 {
+      font-size: 64px !important;
+        
+    }
+
+
+    .section2 {
+         flex-direction: column;
+    }
+   #searchicon {
+    display: none;
+   }
+
+  
+
+
+    .subsection {
+        flex-direction: column ;
+    
+    }
+
+    .startBtn {
+        margin-left: 20px;
+    }
+
+    .Section4 {
+        flex-direction: column;
+    }
+
+    .Sectionfour{
+        width: 100%;
+    }
+
+    
+    .subsection1 {
+        flex-direction: column ;
+    
+    }
+
+    .startBtn1{
+        margin-left:20px; 
+    }
+
+     .Section6 {
+        flex-direction: column;
+    }
+
+    .Sectionfive{
+        width: 100%;
+    }
+
+    .subsection5 img {
+        width: 100% !important;
+    }
+ .image7 img{
+    width: 100% !important;
+     
+ }
+  .Section7{
+    flex-direction: column-reverse;
+  } 
+
+  .CSS-container1 {
+    display: block;
+  }
+  .sub-CSS1 button{
+    margin: 25px 0px !important;
+  }
+
+   .CSS-container2 {
+    display: block;
+  }
+  .sub-CSS2 button{
+    margin: 25px 0px !important;
+  }
+
+   .CSS-container3 {
+    display: block;
+  }
+  .sub-CSS3 button{
+    margin: 25px 0px !important;
+  }
+
+  .CSS-container4 {
+    display: block;
+  }
+
+  .CSS-container5 {
+    display: block;
+  }
+
+  .CSS-container6 {
+    display: block;
+  }
+
+  .overall {
+    display: none;
+  }
+  
+  
+
+  
+
+ 
+
+
+}

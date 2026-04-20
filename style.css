@@ -1,0 +1,746 @@
+ * {
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 0 ;
+}
+
+.logo {
+    width: 12%;
+}
+
+.section1 {
+    display: flex;
+   
+}
+
+.first {
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    
+}
+
+
+
+.section1 select {
+    width: 6.7%;
+    margin: 10px;
+    border: none;
+    text-align: end;
+}
+
+.section1 a {
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    font-size: small;
+
+}
+
+.section1 button {
+    width: 13%;
+    border: 0px solid white;
+    border-radius: 70px;
+    font-weight: 550;
+    /* margin: 7px; */
+    font-size: 12px;
+    background-color: white;
+    
+}
+
+.section1 input {
+    width: 18%;
+    border-radius: 20px;
+    border: none;
+    margin: 6px;
+}
+
+.div1 {
+     padding: 25px;
+    background-color: #1a73e8;
+    color: white;
+    font-size: 16px;
+}
+.div1 p {
+    margin-top: 50px;
+}
+
+
+.div2 {
+     
+    padding: 25px;
+    background-color: #e8f0fe;
+    color: #333fa8;
+    font-size: 14px;
+}
+.div2 a {
+    color: #333fa8;
+}
+
+ .header h1 {
+       font-size: 60px;
+       margin-top: 3.5rem;
+ }
+
+ .header p {
+     line-height: 1.3;
+     max-width: 100ch;
+     margin-top: 2.5rem;
+     font-size: larger;
+     
+     
+ }
+
+ .header img {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* padding: 60px; */
+    width: 85%;
+    border-radius: 30px;
+    margin-top: 4.3rem;
+    margin-left: 2.1rem;
+     
+     
+ }
+
+ .header {
+    display: flex;
+    margin: 18px;
+     
+ }
+
+ .sub1 {
+     text-align: center;
+   padding: 30px;
+   /* background-color: blue; */
+   flex: 0 0 25%;
+   line-height: 1.5;
+   margin-top: 4%;
+ }
+
+ .sub1 img {
+    width: 30%;
+ }
+ 
+ .sub1 a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 400;
+ }
+ .sub1 p{
+    font-size: 15px;
+ }
+
+ .sub2 {
+   text-align: center;
+   padding: 50px;
+   background-color: #f5f6f7;
+   border-radius: 25px;
+   padding-top: 5%;
+   flex: 0 0 20%;
+   
+ }
+ .sub2 img{
+    width: 200px;
+ }
+
+ .sub2 a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 550;
+ }
+
+ .sub2 p {
+    font-size: 14px;
+ }
+
+ .sub2 button {
+    color: #1a73e8;
+    border-radius: 20px;
+    width: 60%;
+    padding: 10px;
+    border: 2px solid #1a73e8;
+    background-color: white;
+ }
+ .section2{
+    display: flex;
+    margin-top: 10%;
+    
+ }
+
+ .sub2 button:hover {
+   border: none;
+ }
+ 
+ .Section3 {
+    background-color: #f5f6f7;
+    margin-top: 35px;
+    padding: 1px;
+     
+ }
+
+  
+ .Section3 h1 {
+    font-size: 48px;
+    margin: 20px;
+ }
+ .web {
+   margin: 20px;
+ }
+
+  .subsection {
+   display: flex;
+   justify-content: space-between;
+   gap: 25%;
+   align-items: center;
+   padding-top: 1%;
+ }
+
+ .startBtn button{
+    color: #1a73e8;
+   padding: 13px 40px;
+   border-radius: 20px;
+   border: 2px solid #1a73e8;
+   background-color: white;
+ }
+
+  .startBtn button:hover {
+   border: none;
+  }
+
+  .Section4 {
+   display: flex;
+   gap: 20px;
+       padding: 30px;
+       background-color: #f5f6f7;
+       
+  }
+
+  .Sectionfour {
+      background-color: white;
+      width: 33%;
+      border-radius: 30px;
+      padding: 50px;
+      gap: 40px;
+      
+  }
+
+  .subsection4 i {
+   color: #1a73e8;
+  }
+
+  .subsection4  {
+   font-size: 40px;
+   text-align: center;
+   margin: 60px;
+   
+  }
+
+.link {
+   text-align: center;
+}
+
+  .link a{
+   text-decoration: none;
+   color: rgb(67, 64, 64);
+   font-size: 17px;
+    
+  }
+
+  .link p {
+    font-size: 14px;
+  }
+
+  .link button {
+   color: #1a73e8;
+   background-color: white;
+   border-radius: 20px;
+   width: 60%;
+   padding: 14px;
+   border: 2px solid ;
+  }
+
+  .link button:hover {
+    border: none;
+  }
+
+  .Section5 {
+    background-color: white;
+    
+     
+ }
+
+  
+ .Section5 h1 {
+    font-size: 48px;
+    margin: 20px;
+ }
+ .web1 {
+   margin: 20px;
+ }
+
+  .subsection1 {
+   display: flex;
+   justify-content: space-between;
+   gap: 25%;
+   align-items: center;
+    padding-top: 1%;
+ }
+
+ .startBtn1 button{
+    color: #1a73e8;
+   padding: 13px 40px;
+   border-radius: 20px;
+   border: 2px solid #1a73e8;
+   background-color: white;
+ }
+
+  .startBtn1 button:hover {
+   border: none;
+  }
+
+   .Section6 {
+   display: flex;
+   gap: 20px;
+    background-color: white;
+    margin: 20px;
+       
+  }
+
+  .Sectionfive {
+      background-color: #f5f6f7;
+      width: 33%;
+      border-radius: 30px;
+      padding: 68px;
+      /* gap: 40px; */
+      
+  }
+
+  .subsection5 i {
+   color: #1a73e8;
+  }
+
+  /* .subsection5  {
+   width: 30%;
+   text-align: center;
+   margin: 40px;
+  } */
+
+  .subsection5 img {
+    width: 100%;
+    border-radius: 30px;
+    padding: 30px;
+  }
+
+.link5 {
+   text-align: center;
+   padding: 10px;
+}
+
+  .link5 a{
+   text-decoration: none;
+   color: rgb(67, 64, 64);
+   font-size: 25px;
+    
+  }
+
+  .link5 p {
+    font-size: 14px;
+  }
+
+  .link5 button {
+   color: #1a73e8;
+   border-radius: 20px;
+   width: 60%;
+   padding: 14px;
+   border: 2px solid ;
+  }
+
+  .span1 {
+    color: #1e59ad;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .link5 button:hover{
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+  }
+
+
+  .Section7 {
+    background-color: #f5f6f7;
+    margin-top: 35px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+ }
+
+  
+ .Section7 h1 {
+    font-size: 30px;
+ }
+
+ .web7 {
+   margin: 20px;
+   font-size: 16px;
+   font-size: bold;
+ }
+
+  .subsection7 {
+   /* display: flex; */
+   justify-content: space-between;
+   padding-top: 1rem;
+   /* align-items: center; */
+ }
+
+.Section7 p{
+  margin: 30px 0;
+}
+ .startBtn7{
+    color: #1a73e8;
+    border: 2px soldid #1a73e8;
+    margin: 0 auto;
+    display: block;
+    padding: 14px 30px;
+    border-color: #1a73e8;
+    border-radius: 30px;
+    background-color: white;
+    font-weight: 550;
+    /* margin: 10px 10px 10px 60px; */
+    text-align: center;
+ }
+
+ .startBtn7 button {
+ 
+ }
+
+  .startBtn7 button:hover {
+   border: none;
+   background-color: #1a73e8;
+   color: white;
+   
+  }
+
+  .image7 img {
+    width: 77%;
+    
+  }
+
+  .image7 {
+    display: flex;
+    
+  }
+
+.div7 {
+    display: flex;
+    
+    
+}
+  /* gap: 10px; */
+
+.CSS-container1 {
+  background-color: white;
+  padding: 50px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.CSS-container1 h1 {
+  font-size: 32px;
+  font-family: sans-serif;
+}
+
+.CSS-container1 p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.CSS-container1 button {
+  background-color: white;
+  color: #1a73e8;
+  padding: 10px 35px;
+  border: 2px solid #1a73e8;
+  border-radius: 20px;
+  font-weight: 550;
+ 
+}
+
+.sub-CSS1 a{
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 20px;
+  color: black;
+}
+.sub-CSS1 p {
+  font-size: 16px;
+}
+
+.sub-CSS1 a:hover {
+  text-decoration: underline;
+}
+
+.sub-CSS1 button:hover {
+  border: none;
+}
+
+
+.CSS-container2 {
+  background-color: #f5f6f7;
+  padding: 50px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.CSS-container2 h1 {
+  font-size: 32px;
+  font-family: sans-serif;
+}
+
+.CSS-container2 p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.CSS-container2 button {
+  background-color: white;
+  color: #1a73e8;
+  padding: 10px 35px;
+  border: 2px solid #1a73e8;
+  border-radius: 20px;
+  font-weight: 550;
+ 
+}
+
+.sub-CSS2 a{
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 20px;
+  color: black;
+}
+.sub-CSS2 p {
+  font-size: 16px;
+}
+
+.sub-CSS2 a:hover {
+  text-decoration: underline;
+}
+
+.sub-CSS2 button:hover {
+  border: none;
+}
+
+
+.CSS-container3 {
+  background-color: white;
+  padding: 50px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.CSS-container3 h1 {
+  font-size: 32px;
+  font-family: sans-serif;
+}
+
+.CSS-container3 p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.CSS-container3 button {
+  background-color: white;
+  color: #1a73e8;
+  padding: 10px 35px;
+  border: 2px solid #1a73e8;
+  border-radius: 20px;
+  font-weight: 550;
+ 
+}
+
+.sub-CSS3 a{
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 20px;
+  color: black;
+}
+.sub-CSS3 p {
+  font-size: 16px;
+}
+
+.sub-CSS3 a:hover {
+  text-decoration: underline;
+}
+
+.sub-CSS3 button:hover {
+  border: none;
+}
+
+
+.CSS-container4 {
+  background-color: #f5f6f7;
+  padding: 50px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.CSS-container4 h1 {
+  font-size: 32px;
+  font-family: sans-serif;
+}
+
+.CSS-container4 p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.CSS-container4 button {
+  background-color: white;
+  color: #1a73e8;
+  padding: 10px 35px;
+  border: 2px solid #1a73e8;
+  border-radius: 20px;
+  font-weight: 550;
+ 
+}
+
+.sub-CSS4 a{
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 20px;
+  color: black;
+}
+.sub-CSS4 p {
+  font-size: 16px;
+}
+
+.sub-CSS4 a:hover {
+  text-decoration: underline;
+}
+
+.sub-CSS4 button:hover {
+  border: none;
+}
+
+
+
+.CSS-container5 {
+  background-color: white;
+  padding: 50px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.CSS-container5 h1 {
+  font-size: 32px;
+  font-family: sans-serif;
+}
+
+.CSS-container5 p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.CSS-container5 button {
+  background-color: white;
+  color: #1a73e8;
+  padding: 10px 35px;
+  border: 2px solid #1a73e8;
+  border-radius: 20px;
+  font-weight: 550;
+ 
+}
+
+.sub-CSS5 a{
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 20px;
+  color: black;
+}
+.sub-CSS5 p {
+  font-size: 16px;
+}
+
+.sub-CSS5 a:hover {
+  text-decoration: underline;
+}
+
+.sub-CSS5 button:hover {
+  border: none;
+}
+
+
+
+.CSS-container6 {
+  background-color:#f5f6f7;
+  padding: 50px 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.CSS-container6 h1 {
+  font-size: 32px;
+  font-family: sans-serif;
+}
+
+.CSS-container6 p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.CSS-container6 button {
+  background-color: white;
+  color: #1a73e8;
+  padding: 10px 35px;
+  border: 2px solid #1a73e8;
+  border-radius: 20px;
+  font-weight: 550;
+ 
+}
+
+.sub-CSS6 a{
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 20px;
+  color: black;
+}
+.sub-CSS6 p {
+  font-size: 16px;
+}
+
+.sub-CSS6 a:hover {
+  text-decoration: underline;
+}
+
+.sub-CSS6 button:hover {
+  border: none;
+}
+
+.overall {
+  background-color: #f5f6f7;
+  text-align: center;
+
+}
+
+.form1 {
+
+}
+.form1 h1 {
+  font-size: 48px;
+  font-family: sans-serif;
+}
+
+.form1 p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+ 
+
+ 
+ 
+
+ 
+ 
